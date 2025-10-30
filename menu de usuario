@@ -1,0 +1,37 @@
+
+print("Ola Usuario")
+
+nome = input("digite seu nome: ")
+idade = int(input("digite sua idade: "))
+
+if idade < 18:
+    print("menor de idade")
+    print("proibido continuar, mude o usuario e reinicie o programa")
+    sys.exit() #fim de programa caso o usuario for menor de idade
+else:
+    print("maior de idade")
+    print("acesso permitido ao usuario")
+    print("carregando menu....")
+
+while True:
+    print("=== MENU ===")
+    print("1 - perfil do usuario")
+    print("2 - Configurações")
+    print("3 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1": #abre o perfil do usuario mostrando as informacoes
+        print("\n=== Perfil do Usuário ===")
+        print(f"Nome: {nome}")
+        print(f"Idade: {idade} anos")
+        input("Pressione ENTER para voltar ao menu...\n")
+
+    elif opcao == "2":  #mostra as configuracoes
+        print("\n⚙️  Configurações")
+        print("Ainda em desenvolvimento...\n")
+        input("Pressione ENTER para voltar ao menu...\n")
+
+    elif opcao == "3":
+        print("Saindo...")
+        break  # interrompe o while true e da fim de programa
